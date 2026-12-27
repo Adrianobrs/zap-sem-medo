@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zap Sem Medo: cartilha contra golpes no WhatsApp</title>
+<!-- Prévia do link no WhatsApp: troque SEU-USUARIO pelo seu usuário do GitHub (2 lugares) -->
+<meta property="og:url" content="https://SEU-USUARIO.github.io/zap-sem-medo/">
+<meta property="og:image" content="https://SEU-USUARIO.github.io/zap-sem-medo/capa.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Proteja-se de golpes no WhatsApp. Cartilha gratuita.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Proteja-se de golpes no WhatsApp">
+<meta property="og:description" content="Cartilha gratuita: veja como reconhecer golpes, o que fazer se cair e a verdade sobre o Muse.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Cartilha gratuita: como reconhecer golpes no WhatsApp, o que fazer se você caiu e o que a IA Muse realmente faz.">
+<style>
+:root{--fundo:#fbfaf6;--papel:#fff;--tinta:#1c2438;--suave:#4d566c;--linha:#d8d6cc;--azul:#1f3f8f;--azul-claro:#e6ebf8;--amarelo:#ffd24a;--vermelho:#a92318;--vermelho-claro:#fbe6e2;--verde:#17633b;--verde-claro:#e0f1e6;--ambar:#7a4b00;--ambar-claro:#fdf0cf}
+*{box-sizing:border-box}
+html{font-size:112.5%;scroll-behavior:smooth}
+html.g{font-size:131%}
+html.gg{font-size:150%}
+body{margin:0;background:var(--fundo);color:var(--tinta);font-family:Verdana,"DejaVu Sans",Geneva,sans-serif;line-height:1.6;overflow-wrap:break-word}
+body.contraste{--fundo:#000;--papel:#000;--tinta:#fff;--suave:#fff;--linha:#fff;--azul:#ffe45c;--azul-claro:#000;--amarelo:#ffe45c;--vermelho:#ff9d92;--vermelho-claro:#000;--verde:#8df0b4;--verde-claro:#000;--ambar:#ffe45c;--ambar-claro:#000}
+.larg{max-width:46rem;margin:0 auto;padding:0 1.1rem}
+a{color:var(--azul)}
+:focus-visible{outline:4px solid var(--amarelo);outline-offset:2px;box-shadow:0 0 0 2px var(--tinta)}
+.pular{position:absolute;left:-999px}
+.pular:focus{left:1rem;top:1rem;background:var(--papel);padding:.6rem;z-index:9}
+.barra{border-bottom:1px solid var(--linha);background:var(--papel)}
+.barra .larg{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;padding-top:.6rem;padding-bottom:.6rem}
+.barra strong{margin-right:auto}
+button,.botao{font:inherit;min-height:2.7rem;padding:.45rem .9rem;border:2px solid var(--azul);border-radius:.5rem;background:var(--papel);color:var(--azul);cursor:pointer;font-weight:700}
+.botao{display:inline-block;text-decoration:none}
+.cheio{background:var(--azul);color:#fff}
+body.contraste .cheio{color:#000}
+h1{font-size:2rem;line-height:1.2;margin:2rem 0 .8rem;text-wrap:balance}
+h2{font-size:1.5rem;line-height:1.25;margin:3rem 0 .7rem;text-wrap:balance}
+h3{font-size:1.1rem;margin:0 0 .4rem}
+p{margin:.5rem 0 1rem}
+.indice{padding:0;margin:1.5rem 0;list-style:none;display:grid;gap:.5rem}
+.indice a{display:block;padding:.8rem 1rem;background:var(--azul-claro);border-radius:.5rem;font-weight:700}
+body.contraste .indice a{border:2px solid}
+.regra{background:var(--amarelo);color:#1c2438;padding:1.1rem 1.2rem;border-radius:.6rem;font-size:1.1rem}
+.regra p{margin:0}
+.cel{max-width:23rem;margin:1.4rem auto;border:.6rem solid #1c2438;border-radius:1.8rem;overflow:hidden;background:var(--azul-claro)}
+body.contraste .cel{border-color:#fff}
+.topo{display:flex;gap:.7rem;align-items:center;padding:.7rem .9rem;background:#1f3f8f;color:#fff;line-height:1.3}
+.topo small{display:block;font-size:.78rem}
+.av{flex:none;width:2.4rem;height:2.4rem;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#fff;border:2px solid #fff}
+.conv{display:flex;flex-direction:column;padding:.9rem .7rem}
+.msg{max-width:88%;padding:.5rem .8rem;margin:.3rem 0;border:1px solid var(--linha);line-height:1.45}
+.msg small{display:block;text-align:right;font-size:.75rem;color:var(--suave)}
+.ele{align-self:flex-start;background:var(--papel);border-radius:.2rem .9rem .9rem .9rem}
+.eu{align-self:flex-end;background:#ffeeb8;border-radius:.9rem .2rem .9rem .9rem}
+body.contraste .eu{background:#000;border:2px solid #ffe45c}
+.aviso{align-self:center;text-align:center;background:var(--papel);border:1px dashed var(--suave);border-radius:.6rem;padding:.5rem .8rem;margin:.4rem 0;font-size:.92rem}
+.so{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.nota{color:var(--vermelho);font-weight:700;font-size:.9rem;margin:0 0 .7rem .5rem}
+details{border:1px solid var(--linha);background:var(--papel);border-radius:.5rem;margin:.6rem 0}
+summary{cursor:pointer;padding:.7rem 1rem;font-weight:700;display:flex;gap:.9rem;align-items:center;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-left:auto;font-size:1.5rem;color:var(--azul)}
+details[open] summary::after{content:"\2212"}
+.fig{display:block;width:100%;height:auto;background:#e6ebf8;border-radius:.7rem;margin:1.2rem 0}
+.ico{flex:none;width:3.2rem;height:3.2rem;padding:.3rem;background:#e6ebf8;border-radius:.5rem}
+.tirar{list-style:none;padding:0}
+.tirar li{display:flex;gap:1.1rem;align-items:center;background:var(--papel);border:1px solid var(--linha);border-radius:.6rem;padding:1rem;margin-bottom:.9rem}
+.pf{flex:none;width:11rem;background:#e6ebf8;border-radius:.5rem}
+@media(max-width:560px){.tirar li{flex-direction:column;align-items:stretch}.pf{width:100%;height:13rem}}
+details>div{padding:0 1rem .4rem}
+.caso{background:var(--papel);border:1px solid var(--linha);border-radius:.6rem;padding:1rem 1.1rem;margin:.9rem 0}
+.selo{display:inline-block;font-weight:700;padding:.15rem .7rem;border-radius:.3rem;margin-bottom:.4rem}
+.mito{background:var(--vermelho-claro);color:var(--vermelho)}
+.parte{background:var(--ambar-claro);color:var(--ambar)}
+.verd{background:var(--verde-claro);color:var(--verde)}
+body.contraste .selo{border:2px solid}
+ol.passos>li{margin-bottom:.9rem;padding-left:.3rem}
+li{margin-bottom:.4rem}
+.opcoes{display:flex;flex-wrap:wrap;gap:.6rem;margin:.8rem 0}
+.resp{padding:.8rem 1rem;border-radius:.5rem;margin:.6rem 0}
+.resp.ok{background:var(--verde-claro);color:var(--verde)}
+.resp.nao{background:var(--vermelho-claro);color:var(--vermelho)}
+.fontes{font-size:.88rem}
+footer{border-top:1px solid var(--linha);margin-top:3rem;padding:1.5rem 0 3rem;color:var(--suave);font-size:.88rem}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.barra,#teste,#opiniao,.indice{display:none}}
+</style>
+</head>
+<body>
+<a class="pular" href="#inicio">Pular para o conteúdo</a>
+<div class="barra"><div class="larg">
+  <strong>Zap Sem Medo</strong>
+  <button type="button" id="letra">Aumentar letra</button>
+  <button type="button" id="contraste" aria-pressed="false">Alto contraste</button>
+</div></div>
+
+<main class="larg" id="inicio">
+<h1>Golpe no WhatsApp: aprenda a reconhecer antes de cair</h1>
+<p>Uma cartilha gratuita, em linguagem simples, para você e sua família. Também explicamos o Muse, a inteligência artificial que apareceu no WhatsApp e deixou muita gente com medo.</p>
+
+<svg class="fig" viewBox="0 0 640 300" role="img" aria-label="Desenho de uma senhora de óculos, desconfiada, olhando um pedido urgente de Pix no celular. Ao lado, um escudo de proteção." fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 300V262Q320 232 640 262V300Z" fill="#c9d4f0" stroke="none"/>
+<path d="M96 300Q100 204 190 200Q282 204 288 300Z" fill="#1f3f8f"/>
+<path d="M172 176V204Q190 220 208 204V176Z" fill="#c98f68"/>
+<circle cx="190" cy="50" r="24" fill="#e9e9ee"/>
+<path d="M128 128Q122 62 190 60Q258 62 252 128Q250 150 240 156H140Q130 150 128 128Z" fill="#e9e9ee"/>
+<ellipse cx="190" cy="130" rx="48" ry="55" fill="#c98f68"/>
+<path d="M142 116Q150 80 190 80Q230 80 238 116Q214 94 190 98Q166 94 142 116Z" fill="#e9e9ee"/>
+<circle cx="170" cy="130" r="15" fill="#fff"/><circle cx="210" cy="130" r="15" fill="#fff"/><path d="M185 130H195"/>
+<circle cx="174" cy="131" r="3.5" fill="#1c2438"/><circle cx="214" cy="131" r="3.5" fill="#1c2438"/>
+<path d="M158 108L178 106M202 100L222 106M178 164Q190 158 204 163"/>
+<g transform="rotate(8 322 210)"><rect x="286" y="146" width="72" height="124" rx="11" fill="#1c2438"/><rect x="294" y="158" width="56" height="96" rx="4" fill="#fff" stroke="none"/><path d="M322 176L340 208H304Z" fill="#ffd24a" stroke-width="3"/><path d="M322 187V196M322 202V202.5" stroke-width="3"/><path d="M304 224H340M304 236H328" stroke="#9aa5c4"/></g>
+<path d="M262 296Q276 262 296 250Q308 246 308 258Q306 276 288 298Z" fill="#c98f68"/>
+<path d="M400 44H590Q606 44 606 60V124Q606 140 590 140H430L394 166L404 138Q386 136 386 120V60Q386 44 400 44Z" fill="#fff"/>
+<text x="496" y="86" text-anchor="middle" font-family="Verdana,sans-serif" font-size="25" font-weight="700" fill="#1c2438" stroke="none">Faz um Pix</text>
+<text x="496" y="118" text-anchor="middle" font-family="Verdana,sans-serif" font-size="25" font-weight="700" fill="#a92318" stroke="none">urgente?</text>
+<path d="M500 176L548 192V226Q546 260 500 280Q454 260 452 226V192Z" fill="#ffd24a"/><path d="M478 228L494 245L524 210" stroke-width="8"/>
+</svg>
+<div class="regra"><p><strong>A regra que mais protege:</strong> pediu dinheiro ou código? Pare e ligue para a pessoa, no número que você já tinha.</p></div>
+
+<ul class="indice">
+  <li><a href="#cai">Caí em um golpe, e agora?</a></li>
+  <li><a href="#golpes">Os golpes mais comuns</a></li>
+  <li><a href="#proteger">Proteja sua conta</a></li>
+  <li><a href="#muse">Muse: o que é verdade e o que é boato</a></li>
+  <li><a href="#tirar">Dá para tirar o bonequinho do Muse da tela?</a></li>
+  <li><a href="#teste">Teste: golpe ou não?</a></li>
+</ul>
+
+<h2>Veja um golpe por dentro</h2>
+<p>Esta conversa é inventada, mas é assim que acontece. Repare nos sinais em vermelho.</p>
+<div class="cel" role="group" aria-label="Conversa inventada com Filho"><div class="topo"><span class="av" style="background:#1f3f8f" aria-hidden="true">F</span><span><b>Filho</b><small>número novo, não está nos contatos</small></span></div><div class="conv"><div class="msg ele"><span class="so">Golpista: </span>Oi mãe, troquei de número. Salva esse aqui<small>14:02</small></div><p class="nota">Sinal 1: número novo, do nada</p><div class="msg eu"><span class="so">Você: </span>Oi filho! O que houve com o outro?<small>14:03</small></div><div class="msg ele"><span class="so">Golpista: </span>Caiu na água. Mãe, preciso pagar uma conta hoje e meu banco travou. Faz um Pix de R$ 850 pra mim?<small>14:04</small></div><p class="nota">Sinal 2: pede dinheiro com pressa</p><div class="msg eu"><span class="so">Você: </span>Vou te ligar<small>14:05</small></div><div class="msg ele"><span class="so">Golpista: </span>Não consigo atender, tô em reunião. Faz logo, por favor<small>14:05</small></div><p class="nota">Sinal 3: foge da ligação</p><div class="msg eu"><span class="so">Você: </span>Já liguei no seu número antigo e você atendeu. Isso é golpe!<small>14:09</small></div></div></div>
+
+<section id="golpes">
+<h2>Os golpes mais comuns</h2>
+<p>Toque em cada um para abrir.</p>
+<details><summary><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="22" r="13" fill="#c98f68"/><path d="M8 60Q10 38 32 38Q54 38 56 60Z" fill="#1f3f8f"/><path d="M17 17H47V25Q40 30 32 24Q24 30 17 25Z" fill="#1c2438"/></svg><span>Falso parente, com "número novo"</span></summary><div>
+  <p>O golpista usa a foto de um filho, neto ou amigo e pede um Pix urgente.</p>
+  <p><strong>O que fazer:</strong> ligue para o número antigo da pessoa. Faça uma pergunta que só ela saberia responder.</p></div></details>
+<details><summary><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8L24 6L30 20L23 26Q28 38 39 42L45 34L58 41L56 51Q52 58 44 56Q14 46 9 18Q8 10 14 8Z" fill="#ffd24a"/><path d="M40 6V18M40 26V26.5M52 10V20M52 27V27.5" stroke="#a92318"/></svg><span>"Bom dia" de desconhecido e ameaça de falsa facção</span></summary><div>
+  <p>Um número desconhecido manda só um "bom dia". Quando você responde, a pessoa liga, diz que é de uma facção, faz ameaças e exige um Pix.</p>
+  <div class="cel" role="group" aria-label="Conversa inventada com número desconhecido"><div class="topo"><span class="av" style="background:#4d566c" aria-hidden="true">?</span><span><b>Número desconhecido</b><small>foto de alguém que você não conhece</small></span></div><div class="conv"><div class="msg ele"><span class="so">Golpista: </span>Oi, bom dia!<small>08:10</small></div><p class="nota">Sinal 1: não diz quem é nem o que quer</p><div class="msg eu"><span class="so">Você: </span>Bom dia! Quem é?<small>08:15</small></div><p class="nota">Sinal 2: sua resposta mostra que o número é usado, e ele liga em seguida</p><p class="aviso">Ligação recebida, 08:16<br>"Sou da facção. Faz um Pix agora ou a gente vai na sua casa."</p><p class="nota">Sinal 3: usa o medo para você pagar sem pensar</p><p class="aviso">Você desligou e bloqueou este número</p></div></div>
+  <p><strong>Por que assusta:</strong> eles podem saber seu nome, seu endereço ou o nome de parentes. A polícia explica que esses dados costumam vir de redes sociais e da internet, e que na maioria dos casos a ameaça é falsa.</p>
+  <p><strong>O que fazer:</strong></p>
+  <ul>
+    <li>Desligue. Não discuta e não confirme nenhum dado.</li>
+    <li>Não faça o Pix.</li>
+    <li>Tire prints do número e das mensagens. Depois, bloqueie.</li>
+    <li>Conte para alguém de confiança. Não passe por isso sozinho.</li>
+    <li>Registre um boletim de ocorrência.</li>
+    <li><strong>Alguém apareceu na sua casa, ou você acha que o perigo é real? Ligue 190.</strong></li>
+  </ul>
+  <p><strong>Para evitar:</strong> não responda a "oi" de número desconhecido. Quem precisa falar com você diz quem é.</p></div></details>
+<details><summary><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="14" width="56" height="36" rx="6" fill="#fff"/><path d="M14 28V36M23 28V36M32 28V36M41 28V36M50 28V36" stroke="#a92318"/></svg><span>Roubo da conta pelo código de 6 números</span></summary><div>
+  <p>Alguém inventa uma história (sorteio, entrega, anúncio) e pede o código que chegou por SMS. Com esse código, a pessoa entra no seu WhatsApp.</p>
+  <div class="cel" role="group" aria-label="Conversa inventada com Loja de Prêmios"><div class="topo"><span class="av" style="background:#7a4b00" aria-hidden="true">L</span><span><b>Loja de Prêmios</b><small>conta desconhecida</small></span></div><div class="conv"><div class="msg ele"><span class="so">Golpista: </span>Parabéns! Você ganhou uma cesta de Natal. Chegou um código de 6 números por SMS. Me passa pra liberar?<small>10:12</small></div><div class="msg eu"><span class="so">Você: </span>Não passo código para ninguém.<small>10:14</small></div></div></div>
+  <p><strong>O que fazer:</strong> nunca passe o código a ninguém, nem a quem diz ser do WhatsApp.</p></div></details>
+<details><summary><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 38V30Q12 10 32 10Q52 10 52 30V38"/><rect x="6" y="32" width="12" height="18" rx="4" fill="#ffd24a"/><rect x="46" y="32" width="12" height="18" rx="4" fill="#ffd24a"/><path d="M52 50Q50 58 36 58"/></svg><span>Falsa central do banco</span></summary><div>
+  <p>A mensagem avisa sobre uma "compra suspeita" e pede senha, transferência ou instalação de um aplicativo.</p>
+  <div class="cel" role="group" aria-label="Conversa inventada com Central do Banco"><div class="topo"><span class="av" style="background:#a92318" aria-hidden="true">B</span><span><b>Central do Banco</b><small>conta desconhecida</small></span></div><div class="conv"><div class="msg ele"><span class="so">Golpista: </span>Detectamos uma compra de R$ 2.340 no seu cartão. Para cancelar, instale o aplicativo de segurança deste link.<small>16:20</small></div><div class="msg eu"><span class="so">Você: </span>Vou ligar para o número do meu cartão.<small>16:22</small></div></div></div>
+  <p><strong>O que fazer:</strong> encerre a conversa. Ligue para o telefone que está no verso do cartão.</p></div></details>
+<details><summary><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M32 8V56M18 56H46M10 18H54"/><path d="M2 38L10 18L18 38Q10 46 2 38ZM46 38L54 18L62 38Q54 46 46 38Z" fill="#ffd24a"/></svg><span>Falso advogado</span></summary><div>
+  <p>O golpista diz que você ganhou um processo e precisa pagar uma taxa para receber.</p>
+  <div class="cel" role="group" aria-label="Conversa inventada com Dr. Advogado"><div class="topo"><span class="av" style="background:#17633b" aria-hidden="true">A</span><span><b>Dr. Advogado</b><small>número novo, não está nos contatos</small></span></div><div class="conv"><div class="msg ele"><span class="so">Golpista: </span>Boa notícia! Seu processo foi ganho. Para liberar o valor, pague hoje a taxa de R$ 490 por Pix.<small>09:31</small></div><div class="msg eu"><span class="so">Você: </span>Vou falar com o escritório pelo telefone que eu já tenho.<small>09:35</small></div></div></div>
+  <p><strong>O que fazer:</strong> não pague. Fale com seu advogado pelo telefone que você já tinha.</p></div></details>
+<details><summary><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="28" width="48" height="30" rx="3" fill="#ffd24a"/><path d="M4 18H60V29H4Z" fill="#a92318"/><path d="M32 18V58M32 18Q16 14 20 6Q28 2 32 18Q36 2 44 6Q48 14 32 18"/></svg><span>Prêmio, emprego ou dinheiro fácil</span></summary><div>
+  <p>A mensagem promete um ganho e pede que você clique em um link ou pague algo antes.</p>
+  <div class="cel" role="group" aria-label="Conversa inventada com Vagas em Casa"><div class="topo"><span class="av" style="background:#1f3f8f" aria-hidden="true">V</span><span><b>Vagas em Casa</b><small>conta desconhecida</small></span></div><div class="conv"><div class="msg ele"><span class="so">Golpista: </span>Ganhe R$ 300 por dia curtindo vídeos! Para começar, faça um depósito de R$ 50.<small>11:47</small></div><div class="msg eu"><span class="so">Você: </span>Emprego de verdade não cobra para começar.<small>11:50</small></div></div></div>
+  <p><strong>O que fazer:</strong> não clique e não pague. Procure a empresa pelo site ou telefone oficial.</p></div></details>
+</section>
+
+<section id="proteger">
+<h2>Proteja sua conta</h2>
+<ol class="tirar">
+<li><svg class="pf" viewBox="0 0 240 240" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="30" y="8" width="180" height="250" rx="18" fill="#1c2438"/><rect x="39" y="22" width="162" height="230" rx="5" fill="#fff" stroke="none"/><text x="120" y="50" font-size="12" fill="#1c2438" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Confirmação em</text><text x="120" y="66" font-size="12" fill="#1c2438" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">duas etapas</text><path d="M107 104V95Q107 82 120 82Q133 82 133 95V104" stroke-width="5"/><rect x="100" y="102" width="40" height="30" rx="5" fill="#ffd24a" stroke-width="3"/><rect x="49.0" y="148" width="19" height="25" rx="4" fill="#e6ebf8" stroke="none"/><circle cx="58.5" cy="160.5" r="3.5" fill="#1f3f8f" stroke="none"/><rect x="73.5" y="148" width="19" height="25" rx="4" fill="#e6ebf8" stroke="none"/><circle cx="83.0" cy="160.5" r="3.5" fill="#1f3f8f" stroke="none"/><rect x="98.0" y="148" width="19" height="25" rx="4" fill="#e6ebf8" stroke="none"/><circle cx="107.5" cy="160.5" r="3.5" fill="#1f3f8f" stroke="none"/><rect x="122.5" y="148" width="19" height="25" rx="4" fill="#e6ebf8" stroke="none"/><circle cx="132.0" cy="160.5" r="3.5" fill="#1f3f8f" stroke="none"/><rect x="147.0" y="148" width="19" height="25" rx="4" fill="#e6ebf8" stroke="none"/><circle cx="156.5" cy="160.5" r="3.5" fill="#1f3f8f" stroke="none"/><rect x="171.5" y="148" width="19" height="25" rx="4" fill="#e6ebf8" stroke="none"/><circle cx="181.0" cy="160.5" r="3.5" fill="#1f3f8f" stroke="none"/><rect x="62" y="190" width="116" height="30" rx="15" fill="#1f3f8f" stroke="none"/><text x="120" y="210" font-size="13" fill="#fff" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Ativar</text></svg><div><h3>1. Crie um PIN no WhatsApp</h3><p>Abra Configurações, depois Conta, depois Confirmação em duas etapas, e toque em Ativar. Não conte o PIN a ninguém.</p></div></li>
+<li><svg class="pf" viewBox="0 0 240 240" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="30" y="8" width="180" height="250" rx="18" fill="#1c2438"/><rect x="39" y="22" width="162" height="230" rx="5" fill="#fff" stroke="none"/><text x="120" y="50" font-size="12" fill="#1c2438" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Dispositivos</text><text x="120" y="66" font-size="12" fill="#1c2438" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">conectados</text><path d="M39 80H201" stroke="#d8dcea" stroke-width="2"/><rect x="50" y="95" width="28" height="19" rx="2" stroke-width="3"/><path d="M46 120H82" stroke-width="3"/><text x="92" y="104" font-size="11" fill="#1c2438" text-anchor="start" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Meu notebook</text><text x="92" y="119" font-size="10" fill="#4d566c" text-anchor="start"  font-family="Verdana,sans-serif" stroke="none">ativo agora</text><rect x="44" y="138" width="152" height="46" rx="6" fill="#fbe6e2" stroke="#a92318" stroke-width="3"/><rect x="52" y="150" width="24" height="16" rx="2" stroke="#a92318" stroke-width="3"/><path d="M49 171H79" stroke="#a92318" stroke-width="3"/><text x="90" y="157" font-size="11" fill="#a92318" text-anchor="start" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Desconhecido</text><text x="90" y="173" font-size="10" fill="#a92318" text-anchor="start"  font-family="Verdana,sans-serif" stroke="none">quem é este?</text><rect x="76" y="198" width="88" height="28" rx="14" fill="#a92318" stroke="none"/><text x="120" y="217" font-size="13" fill="#fff" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Sair</text></svg><div><h3>2. Confira os aparelhos ligados à sua conta</h3><p>Em Configurações, abra Dispositivos conectados. Se houver algum que você não conhece, toque nele e escolha Sair.</p></div></li>
+<li><svg class="pf" viewBox="0 0 240 240" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="30" y="8" width="180" height="250" rx="18" fill="#1c2438"/><rect x="39" y="22" width="162" height="230" rx="5" fill="#fff" stroke="none"/><text x="120" y="52" font-size="14" fill="#1c2438" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Filho?</text><path d="M39 66H201" stroke="#d8dcea" stroke-width="2"/><rect x="46" y="80" width="118" height="30" rx="8" fill="#e6ebf8" stroke="none"/><text x="56" y="99" font-size="12" fill="#1c2438" text-anchor="start"  font-family="Verdana,sans-serif" stroke="none">Me faz um Pix?</text><rect x="70" y="122" width="124" height="44" rx="8" fill="#e0f1e6" stroke="none"/><text x="80" y="140" font-size="12" fill="#1c2438" text-anchor="start"  font-family="Verdana,sans-serif" stroke="none">Qual é a nossa</text><text x="80" y="156" font-size="12" fill="#1c2438" text-anchor="start"  font-family="Verdana,sans-serif" stroke="none">palavra secreta?</text><rect x="46" y="178" width="60" height="30" rx="8" fill="#e6ebf8" stroke="none"/><text x="76" y="197" font-size="14" fill="#1c2438" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">...</text></svg><div><h3>3. Combine uma palavra secreta com a família</h3><p>Quem pedir dinheiro precisa dizer a palavra.</p></div></li>
+</ol>
+<p class="fontes">Telas ilustrativas, com nomes inventados. No seu celular elas podem ser um pouco diferentes.</p>
+</section>
+
+<section id="cai">
+<h2>Caí em um golpe, e agora?</h2>
+<svg class="fig" viewBox="0 0 640 230" role="img" aria-label="Desenho de um celular com um Pix enviado e o botão Contestar. Uma seta leva ao banco, com um relógio que lembra que é preciso ter pressa." fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="70" y="12" width="200" height="250" rx="20" fill="#1c2438"/><rect x="84" y="32" width="172" height="220" fill="#fff" stroke="none"/>
+<text x="170" y="66" text-anchor="middle" font-size="18" fill="#1c2438" font-family="Verdana,sans-serif" font-weight="700" stroke="none">Pix enviado</text><text x="170" y="98" text-anchor="middle" font-size="24" fill="#a92318" font-family="Verdana,sans-serif" font-weight="700" stroke="none">R$ 850,00</text>
+<path d="M104 118H236M104 136H200" stroke="#c4cadb"/><rect x="100" y="158" width="140" height="44" rx="8" fill="#ffd24a"/><text x="170" y="187" text-anchor="middle" font-size="18" fill="#1c2438" font-family="Verdana,sans-serif" font-weight="700" stroke="none">Contestar</text>
+<path d="M306 116H372M354 98L374 116L354 134" stroke-width="6"/>
+<path d="M410 92L496 44L582 92Z" fill="#1f3f8f"/><path d="M404 188H588M424 100V180M460 100V180M532 100V180M568 100V180" stroke-width="10"/><circle cx="496" cy="140" r="26" fill="#fff"/><path d="M496 124V141L508 148"/>
+</svg>
+<p>A culpa é de quem aplicou o golpe. Aja rápido, nesta ordem:</p>
+<ol class="passos">
+  <li><strong>Fez um Pix? Avise seu banco agora.</strong> No aplicativo do banco, abra o Pix no extrato e procure a opção de contestar. Se não achar, ligue para o banco e peça o MED (Mecanismo Especial de Devolução). O prazo é de 80 dias, mas quanto antes, maior a chance. A devolução não é garantida.</li>
+  <li><strong>Perdeu o WhatsApp? Entre de novo com seu número.</strong> Digite o código que chegar por SMS. Se o aplicativo pedir um PIN que você não criou, talvez seja preciso esperar 7 dias.</li>
+  <li><strong>Avise a família e os amigos</strong> por ligação, para ninguém mandar dinheiro.</li>
+  <li><strong>Guarde as provas.</strong> Tire prints da conversa, do número e do comprovante. Não apague nada.</li>
+  <li><strong>Registre um boletim de ocorrência</strong> na delegacia ou na delegacia virtual do seu estado.</li>
+  <li><strong>Denuncie e bloqueie o número</strong> no WhatsApp, depois de guardar as provas.</li>
+</ol>
+</section>
+
+<section id="muse">
+<h2>Muse: o que é verdade e o que é boato</h2>
+<p>O Muse é um assistente de inteligência artificial da Meta, a empresa dona do WhatsApp. Chegou ao Brasil em 3 de dezembro de 2026 e é para maiores de 18 anos. Usar é opcional.</p>
+<h3>O que ele faz</h3>
+<ul>
+  <li>Responde perguntas por mensagem.</li>
+  <li>Compara preços e acompanha pedidos.</li>
+  <li>Prepara compras e reservas em empresas parceiras.</li>
+  <li>Ajuda com e-mail e agenda, se você ligar esses serviços a ele.</li>
+</ul>
+
+<div class="caso"><span class="selo mito">Boato</span>
+  <h3>"O Muse lê todas as minhas conversas"</h3>
+  <p>Suas conversas com outras pessoas são protegidas por criptografia: segundo o WhatsApp, nem a empresa consegue ler. O Muse vê o que você manda ou encaminha para ele e o que você autorizar.</p></div>
+<div class="caso"><span class="selo parte">Verdade em parte</span>
+  <h3>"O Muse coleta meus dados"</h3>
+  <p>Ele guarda o que você conta a ele e o que vem dos serviços que você ligar. A Meta pode usar essas interações para treinar a inteligência artificial, e isso já vem ligado. Também pode receber dados de outras pessoas que aparecem no que você envia. Entidades de defesa do consumidor criticaram esses pontos.</p></div>
+<div class="caso"><span class="selo parte">Verdade em parte</span>
+  <h3>"O Muse faz compras no meu celular"</h3>
+  <p>Ele pode fazer compras, mas a Meta afirma que cada uma precisa da sua aprovação e que o Muse não vê suas senhas nem seus dados de pagamento. Por isso, leia tudo antes de aprovar.</p></div>
+<div class="caso"><span class="selo mito">Boato</span>
+  <h3>"Se o bonequinho apareceu, já estou usando"</h3>
+  <p>O botão aparece mesmo para quem não pediu. Ele só começa a funcionar se você fizer o cadastro.</p></div>
+<div class="caso"><span class="selo mito">Boato</span>
+  <h3>"Apaguei a conversa, então ele esqueceu tudo"</h3>
+  <p>Apagar a conversa no WhatsApp não apaga a memória do Muse. Isso é feito nas configurações do próprio Muse.</p></div>
+
+<h3>Se você quer usar com mais privacidade</h3>
+<ul>
+  <li><strong>Para não treinar a IA com suas conversas:</strong> no aplicativo Muse, abra Configurações, depois Controles de dados, e desligue "Ajudar a melhorar nossos modelos de IA".</li>
+  <li><strong>Sempre:</strong> não envie senhas, códigos, documentos ou fotos de cartão. Pense bem antes de ligar seu e-mail.</li>
+</ul>
+</section>
+
+<section id="tirar">
+<h2>Dá para tirar o bonequinho da tela do WhatsApp?</h2>
+<p><strong>Hoje, não.</strong> O WhatsApp não oferece nenhuma opção para esconder ou apagar o botão do Muse, nem no Android nem no iPhone.</p>
+<svg class="fig" viewBox="0 0 480 440" role="img" aria-label="Tela ilustrativa com a lista de conversas. O botão do Muse, um bonequinho bege e peludo com rosto sorridente, está marcado em vermelho no canto de baixo, à direita, e aparece ampliado ao lado." fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="12" width="320" height="460" rx="30" fill="#1c2438"/><rect x="22" y="30" width="296" height="430" rx="10" fill="#fff" stroke="none"/><text x="36" y="72" font-size="22" fill="#1c2438" text-anchor="start" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Conversas</text><path d="M22 90H318" stroke="#d8dcea" stroke-width="2"/><circle cx="52" cy="122" r="21" fill="#b5533c" stroke="none"/><text x="52" y="129" font-size="19" fill="#fff" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">M</text><text x="84" y="117" font-size="16" fill="#1c2438" text-anchor="start" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Mãe</text><text x="84" y="138" font-size="13" fill="#4d566c" text-anchor="start"  font-family="Verdana,sans-serif" stroke="none">Já chegou em casa?</text><text x="308" y="117" font-size="11" fill="#4d566c" text-anchor="end"  font-family="Verdana,sans-serif" stroke="none">18:42</text><circle cx="52" cy="184" r="21" fill="#17633b" stroke="none"/><text x="52" y="191" font-size="19" fill="#fff" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">F</text><text x="84" y="179" font-size="16" fill="#1c2438" text-anchor="start" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Família</text><text x="84" y="200" font-size="13" fill="#4d566c" text-anchor="start"  font-family="Verdana,sans-serif" stroke="none">Tia Rosa: bom domingo!</text><text x="308" y="179" font-size="11" fill="#4d566c" text-anchor="end"  font-family="Verdana,sans-serif" stroke="none">17:05</text><circle cx="52" cy="246" r="21" fill="#1f3f8f" stroke="none"/><text x="52" y="253" font-size="19" fill="#fff" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">J</text><text x="84" y="241" font-size="16" fill="#1c2438" text-anchor="start" font-weight="700" font-family="Verdana,sans-serif" stroke="none">João</text><text x="84" y="262" font-size="13" fill="#4d566c" text-anchor="start"  font-family="Verdana,sans-serif" stroke="none">Combinado, até amanhã</text><text x="308" y="241" font-size="11" fill="#4d566c" text-anchor="end"  font-family="Verdana,sans-serif" stroke="none">15:30</text><circle cx="52" cy="308" r="21" fill="#7a4b00" stroke="none"/><text x="52" y="315" font-size="19" fill="#fff" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">T</text><text x="84" y="303" font-size="16" fill="#1c2438" text-anchor="start" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Trabalho</text><text x="84" y="324" font-size="13" fill="#4d566c" text-anchor="start"  font-family="Verdana,sans-serif" stroke="none">Reunião na segunda</text><text x="308" y="303" font-size="11" fill="#4d566c" text-anchor="end"  font-family="Verdana,sans-serif" stroke="none">ontem</text><defs><clipPath id="c1"><circle cx="282" cy="384" r="24"/></clipPath><clipPath id="c2"><circle cx="405" cy="268" r="56"/></clipPath></defs><image href="data:image/jpeg;base64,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" x="258" y="360" width="48" height="48" clip-path="url(#c1)"/><image href="data:image/jpeg;base64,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" x="349" y="212" width="112" height="112" clip-path="url(#c2)"/><circle cx="405" cy="268" r="56" stroke="#a92318"/><circle cx="282" cy="384" r="33" stroke="#a92318" stroke-width="5"/><path d="M382 384H324M340 368L324 384L340 400" stroke="#a92318" stroke-width="6"/><text x="392" y="379" font-size="18" fill="#a92318" text-anchor="start" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Botão</text><text x="392" y="401" font-size="18" fill="#a92318" text-anchor="start" font-weight="700" font-family="Verdana,sans-serif" stroke="none">do Muse</text></svg>
+<p class="fontes">Tela ilustrativa. Imagem do bonequinho: Muse, da Meta, usada só para você reconhecer o botão.</p>
+<p><strong>Mas pode ficar tranquilo:</strong> o bonequinho não é vírus. Ele é só um convite. Se você nunca fez o cadastro, o Muse não está ativado para você.</p>
+<h3>O que você pode fazer</h3>
+<ul>
+  <li><strong>Ignore o botão.</strong> Se tocar nele sem querer, volte e não aceite o cadastro.</li>
+  <li><strong>Reclame com o WhatsApp.</strong> Em Configurações, abra Ajuda e peça uma opção para esconder o botão.</li>
+  <li><strong>Mantenha o WhatsApp atualizado</strong> pela loja oficial do celular. Se a opção for criada, deve chegar em uma atualização.</li>
+</ul>
+<div class="regra"><p><strong>Cuidado com promessas:</strong> não instale "WhatsApp sem Muse" nem aplicativo que diz tirar o bonequinho. Versões modificadas podem roubar seus dados e fazer você perder a conta.</p></div>
+
+<h2>Já ativou o Muse? Veja como desligar</h2>
+<p>O bonequinho continua na tela, mas o Muse deixa de conversar com você pelo WhatsApp.</p>
+<ol class="tirar">
+<li><svg class="pf" viewBox="0 0 240 240" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="50" y="8" width="140" height="224" rx="18" fill="#1c2438"/><rect x="60" y="24" width="120" height="192" rx="4" fill="#fff" stroke="none"/><path d="M60 58H180" stroke="#c4cadb" stroke-width="2"/><circle cx="82" cy="41" r="10" fill="#ffd24a" stroke-width="3"/><text x="126" y="47" text-anchor="middle" font-size="15" fill="#1c2438" font-family="Verdana,sans-serif" font-weight="700" stroke="none">Muse</text><rect x="70" y="76" width="76" height="28" rx="8" fill="#e6ebf8" stroke="none"/><rect x="94" y="114" width="76" height="28" rx="8" fill="#e0f1e6" stroke="none"/><circle cx="82" cy="41" r="18" stroke="#a92318"/></svg><div><h3>1. Abra a conversa com o Muse</h3><p>Use o celular principal. No WhatsApp do computador, essa opção não aparece. Toque na foto do Muse, no alto da tela.</p></div></li>
+<li><svg class="pf" viewBox="0 0 240 240" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="50" y="8" width="140" height="224" rx="18" fill="#1c2438"/><rect x="60" y="24" width="120" height="192" rx="4" fill="#fff" stroke="none"/><circle cx="120" cy="58" r="20" fill="#ffd24a" stroke-width="3"/><text x="120" y="100" text-anchor="middle" font-size="15" fill="#1c2438" font-family="Verdana,sans-serif" font-weight="700" stroke="none">Muse</text><path d="M76 118H164M76 134H146" stroke="#c4cadb"/><rect x="66" y="156" width="108" height="34" rx="7" fill="#fbe6e2" stroke="#a92318" stroke-width="3"/><text x="120" y="178" text-anchor="middle" font-size="13" fill="#a92318" font-family="Verdana,sans-serif" font-weight="700" stroke="none">Desconectar</text></svg><div><h3>2. Toque em Desconectar</h3><p>Desça até o fim, toque em Desconectar do Muse e confirme. Se não achar, escreva na conversa: "Desconecte minha conta do WhatsApp". Depois, você pode apagar a conversa.</p></div></li>
+<li><svg class="pf" viewBox="0 0 240 240" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="50" y="8" width="140" height="224" rx="18" fill="#1c2438"/><rect x="60" y="24" width="120" height="192" rx="4" fill="#fff" stroke="none"/><text x="120" y="52" text-anchor="middle" font-size="12" fill="#1c2438" font-family="Verdana,sans-serif" font-weight="700" stroke="none">Controles</text><text x="120" y="68" text-anchor="middle" font-size="12" fill="#1c2438" font-family="Verdana,sans-serif" font-weight="700" stroke="none">de dados</text><path d="M76 88H164M76 104H146" stroke="#c4cadb"/><path d="M142 141A24 24 0 1 1 131 123M131 111V124H118" stroke="#a92318"/><text x="120" y="196" text-anchor="middle" font-size="12" fill="#a92318" font-family="Verdana,sans-serif" font-weight="700" stroke="none">Redefinir Muse</text></svg><div><h3>3. Apague o que ele guardou</h3><p>Desconectar não apaga seus dados. No aplicativo Muse ou no site muse.ai, abra Configurações, depois Controles de dados, e toque em Redefinir Muse. Isso apaga conversas, arquivos e tarefas, e <strong>não dá para desfazer</strong>.</p></div></li>
+<li><svg class="pf" viewBox="0 0 240 240" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="50" y="8" width="140" height="224" rx="18" fill="#1c2438"/><rect x="60" y="24" width="120" height="192" rx="4" fill="#fff" stroke="none"/><rect x="72" y="40" width="24" height="24" rx="6" fill="#e6ebf8" stroke="none"/><rect x="108" y="40" width="24" height="24" rx="6" fill="#e6ebf8" stroke="none"/><rect x="144" y="40" width="24" height="24" rx="6" fill="#e6ebf8" stroke="none"/><rect x="72" y="76" width="24" height="24" rx="6" fill="#e6ebf8" stroke="none"/><rect x="108" y="76" width="24" height="24" rx="6" fill="#e6ebf8" stroke="none"/><rect x="144" y="76" width="24" height="24" rx="6" fill="#e6ebf8" stroke="none"/><path d="M96 140H144M112 140V130H128V140M102 140L106 186H134L138 140" fill="#fbe6e2" stroke="#a92318"/><path d="M114 152V174M126 152V174" stroke="#a92318" stroke-width="3"/></svg><div><h3>4. Desinstale o aplicativo, se tiver</h3><p>Deixe por último, porque só desinstalar não apaga seus dados. <strong>Android:</strong> procure Muse na Play Store e toque em Desinstalar. <strong>iPhone:</strong> segure o ícone, toque em Remover app e depois em Apagar app.</p></div></li>
+</ol>
+<p><strong>Tem plano pago?</strong> Cancele a assinatura também. Desinstalar não cancela a cobrança.</p>
+<div class="regra"><p><strong>Atenção:</strong> desconfie de quem mandar link ou pedir código para "remover o Muse" do seu celular. Pode ser golpe.</p></div>
+<p class="fontes">As telas são desenhos simplificados. Informações conferidas em 27/12/2026. Os menus podem mudar com as atualizações.</p>
+</section>
+
+<section id="teste">
+<h2>Teste: golpe ou não?</h2>
+<div class="caso">
+  <p id="cont" class="fontes"></p>
+  <p id="perg" tabindex="-1"></p>
+  <div class="opcoes" id="ops"><button type="button" data-r="1">É golpe</button><button type="button" data-r="0">Parece seguro</button></div>
+  <div id="res" aria-live="polite"></div>
+  <button type="button" id="prox" class="cheio" hidden>Próxima</button>
+</div>
+</section>
+
+<section id="opiniao">
+<h2>Ajude outra pessoa</h2>
+<p>Mande esta cartilha para alguém que você quer proteger.</p>
+<div class="opcoes">
+  <a class="botao cheio" id="enviar" href="#" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+  <a class="botao" id="form" href="#" target="_blank" rel="noopener" hidden>Dar minha opinião</a>
+</div>
+</section>
+
+<section>
+<h2>Fontes</h2>
+<ul class="fontes">
+  <li><a href="https://www.whatsapp.com/privacyquestions?lang=pt">WhatsApp: perguntas sobre privacidade</a></li>
+  <li><a href="https://faq.whatsapp.com/479314433984258/?locale=pt_BR">WhatsApp: código de verificação sem solicitação</a></li>
+  <li><a href="https://faq.whatsapp.com/1516007700293140/?cms_platform=android&amp;locale=pt_BR">WhatsApp: como desconectar sua conta do Muse</a></li>
+  <li><a href="https://www.tecstudio.com.br/inteligencia-artificial/como-tirar-o-muse-do-whatsapp-e-do-instagram-o-que-da-para-apagar-e-o-que-fica/">TecStudio: o que dá para tirar do Muse e o que fica</a></li>
+  <li><a href="https://www.zently.com.br/blog/como-tirar-o-muse-do-whatsapp-desconectar-apagar">Zently: o botão do Muse e os aplicativos modificados</a></li>
+  <li><a href="https://tekimobile.com/dicas/como-apagar-conta-dados-muse-o-que-fica-guardado">Tekimobile: como apagar os dados do Muse</a></li>
+  <li><a href="https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/">Meta: Muse chega ao Brasil</a></li>
+  <li><a href="https://about.fb.com/br/news/2026/12/muse-chega-ao-brasil-conectado-as-marcas-que-fazem-parte-do-dia-a-dia-dos-brasileiros/">Meta: Muse e as empresas parceiras</a></li>
+  <li><a href="https://tecnoblog.net/noticias/brasileiros-querem-tirar-o-muse-do-whatsapp-mas-a-meta-nao-deixa/">Tecnoblog: por que o botão do Muse não sai</a></li>
+  <li><a href="https://www.analistas.com.br/noticias/muse-le-suas-conversas-no-whatsapp-o-que-a-ia-da-meta-acessa-e-como-limitar">Analistas: o que o Muse acessa</a></li>
+  <li><a href="https://jornaleconomico.sapo.pt/noticias/a-que-dados-o-asssistente-de-ia-muse-tem-acesso/">Jornal Económico: dados e o Muse</a></li>
+  <li><a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/nova-regra-do-pix-amplia-prazo-para-contestar-golpe">Agência Brasil: prazo para contestar Pix</a></li>
+  <li><a href="https://www.policiacivil.pr.gov.br/Noticia/Golpes-por-mensagens-PCPR-reforca-orientacoes-populacao-sobre-falsas-ameacas">Polícia Civil do Paraná: falsas ameaças por mensagem</a></li>
+  <li><a href="https://www.diariodoamapa.com.br/cadernos/policia/policia-civil-alerta-populacao-para-golpe-da-falsa-faccao/">Diário do Amapá: Polícia Civil alerta para golpe da falsa facção</a></li>
+  <li><a href="https://www.cleidefreires.com.br/policia-civil-do-ap-alerta-para-golpe-da-falsa-faccao-aplicado-por-telefone-e-aplicativos-de-mensagens/">Cleide Freires: orientações da Polícia Civil sobre a falsa facção</a></li>
+  <li><a href="https://www.correio24horas.com.br/minha-bahia/golpe-da-faccao-falsos-traficantes-exigem-dinheiro-e-ameacam-baianos-de-morte-1023">Correio: golpe da facção na Bahia</a></li>
+  <li><a href="https://www.cut.org.br/noticias/golpes-no-whatsapp-veja-como-se-proteger-e-o-que-fazer-se-sua-conta-for-invadida-c45c">CUT: golpes no WhatsApp</a></li>
+  <li><a href="https://cresol.com.br/wp-content/uploads/2026/07/Guia-de-prevencao-e-tratamento-de-golpes-no-whatsapp.pdf">Cresol: guia de prevenção a golpes (PDF)</a></li>
+</ul>
+</section>
+</main>
+
+<footer><div class="larg">Projeto de extensão do curso de Análise e Desenvolvimento de Sistemas da UNINTER, 2026. Material educativo e gratuito, sem vínculo com o WhatsApp ou a Meta. Esta página não pede senhas nem dados bancários.</div></footer>
+
+<script>
+// COLE AQUI o link do seu Google Forms, entre as aspas:
+var LINK_FORMULARIO = "";
+
+var $ = function (id) { return document.getElementById(id); };
+
+// Tamanho da letra (3 níveis) e alto contraste
+var niveis = ["", "g", "gg"], nivel = 0;
+$("letra").onclick = function () {
+  nivel = (nivel + 1) % 3;
+  document.documentElement.className = niveis[nivel];
+  this.textContent = nivel === 2 ? "Letra normal" : "Aumentar letra";
+};
+$("contraste").onclick = function () {
+  this.setAttribute("aria-pressed", document.body.classList.toggle("contraste"));
+};
+
+// Botões de compartilhar e de opinião
+$("enviar").href = "https://wa.me/?text=" + encodeURIComponent("Cartilha gratuita contra golpes no WhatsApp: " + location.href.split("#")[0]);
+if (LINK_FORMULARIO) { $("form").href = LINK_FORMULARIO; $("form").hidden = false; }
+
+// Teste: g = 1 quando é golpe
+var perguntas = [
+  { t: "Um número desconhecido, com a foto da sua filha, diz que trocou de celular e pede um Pix urgente.", g: 1, e: "Foto qualquer um copia. Ligue para o número antigo dela." },
+  { t: "Seu irmão liga por vídeo, vocês conversam, e ele combina de passar na sua casa no domingo.", g: 0, e: "Você viu e ouviu a pessoa, e ela não pediu dinheiro nem código." },
+  { t: "Uma loja diz que você ganhou um prêmio e pede o código de 6 números que chegou por SMS.", g: 1, e: "Esse código abre o seu WhatsApp. Não passe a ninguém." },
+  { t: "Um número que você não conhece manda só \"bom dia\". Você responde, e ele liga fazendo ameaças e pedindo um Pix.", g: 1, e: "Desligue, não pague, guarde os prints e bloqueie. Se achar que o perigo é real, ligue 190." },
+  { t: "Alguém oferece um link para \"remover o Muse\" e pede sua senha para concluir.", g: 1, e: "Ninguém precisa da sua senha para isso. Para desconectar, use a própria conversa com o Muse." },
+  { t: "Você abre o aplicativo do seu banco, por conta própria, para conferir o extrato.", g: 0, e: "Foi você quem abriu o aplicativo oficial. O perigo está em links e ligações que chegam sem você pedir." }
+];
+var i = 0, pontos = 0;
+function mostrar() {
+  $("cont").textContent = "Situação " + (i + 1) + " de " + perguntas.length;
+  $("perg").textContent = perguntas[i].t;
+  $("res").innerHTML = ""; $("ops").hidden = false; $("prox").hidden = true;
+}
+$("ops").onclick = function (ev) {
+  var r = ev.target.getAttribute("data-r");
+  if (r === null) return;
+  var p = perguntas[i], certo = Number(r) === p.g, d = document.createElement("div");
+  if (certo) pontos++;
+  d.className = "resp " + (certo ? "ok" : "nao");
+  d.textContent = (certo ? "Isso mesmo! " : "Cuidado: a resposta certa é \"" + (p.g ? "É golpe" : "Parece seguro") + "\". ") + p.e;
+  $("res").innerHTML = ""; $("res").appendChild(d);
+  $("ops").hidden = true; $("prox").hidden = false;
+  $("prox").textContent = i === perguntas.length - 1 ? "Ver resultado" : "Próxima";
+  $("prox").focus();
+};
+$("prox").onclick = function () {
+  i++;
+  if (i < perguntas.length) { mostrar(); $("perg").focus(); return; }
+  if (i === perguntas.length) {
+    $("cont").textContent = "Resultado"; $("res").innerHTML = "";
+    $("perg").textContent = "Você acertou " + pontos + " de " + perguntas.length + ". " + (pontos === perguntas.length ? "Parabéns!" : "Vale reler a cartilha e tentar de novo.");
+    this.textContent = "Fazer de novo"; $("perg").focus(); return;
+  }
+  i = 0; pontos = 0; mostrar(); $("perg").focus();
+};
+mostrar();
+</script>
+</body>
+</html>
