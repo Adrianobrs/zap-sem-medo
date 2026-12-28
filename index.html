@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zap Sem Medo: cartilha contra golpes no WhatsApp</title>
+<link rel="canonical" href="https://adrianobrs.github.io/zap-sem-medo/">
 <!-- Prévia do link no WhatsApp -->
 <meta property="og:url" content="https://adrianobrs.github.io/zap-sem-medo/">
 <meta property="og:image" content="https://adrianobrs.github.io/zap-sem-medo/capa.jpg">
@@ -323,7 +324,7 @@ footer{border-top:1px solid var(--linha);margin-top:3rem;padding:1.5rem 0 3rem;c
 </section>
 </main>
 
-<footer><div class="larg">Projeto de extensão do curso de Análise e Desenvolvimento de Sistemas da UNINTER, 2026. Material educativo e gratuito, sem vínculo com o WhatsApp ou a Meta. Esta página não pede senhas nem dados bancários.</div></footer>
+<footer><div class="larg">Projeto de extensão do curso de Análise e Desenvolvimento de Sistemas da UNINTER, 2026. Material educativo e gratuito, sem vínculo com o WhatsApp ou a Meta. Esta página não pede senhas nem dados bancários. Contamos as visitas sem cookies e sem saber quem você é.</div></footer>
 
 <script>
 var $ = function (id) { return document.getElementById(id); };
@@ -342,9 +343,15 @@ $("contraste").onclick = function () {
 // Botão de compartilhar
 $("enviar").href = "https://wa.me/?text=" + encodeURIComponent("Cartilha gratuita contra golpes no WhatsApp: " + location.href.split("#")[0]);
 
+// Contador (GoatCounter): registra só a ação, sem identificar a pessoa
+function contar(nome) {
+  if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: nome, title: nome, event: true });
+}
+
 // Opinião em um toque
 document.querySelectorAll("[data-op]").forEach(function (a) {
   a.href = "https://wa.me/?text=" + encodeURIComponent("Minha opinião sobre a cartilha Zap Sem Medo: " + a.getAttribute("data-op") + ".\nO mais útil para mim foi: ");
+  a.addEventListener("click", function () { contar("opiniao: " + a.getAttribute("data-op")); });
 });
 
 // Teste: g = 1 quando é golpe
@@ -378,6 +385,7 @@ $("prox").onclick = function () {
   i++;
   if (i < perguntas.length) { mostrar(); $("perg").focus(); return; }
   if (i === perguntas.length) {
+    contar("teste concluido");
     $("cont").textContent = "Resultado"; $("res").innerHTML = "";
     $("perg").textContent = "Você acertou " + pontos + " de " + perguntas.length + ". " + (pontos === perguntas.length ? "Parabéns!" : "Vale reler a cartilha e tentar de novo.");
     // Relato pronto: a própria pessoa escolhe para quem enviar e completa o texto
@@ -393,5 +401,7 @@ $("prox").onclick = function () {
 };
 mostrar();
 </script>
+<!-- Contador de visitas. O código da conta é "zapsemmedo" -->
+<script data-goatcounter="https://zapsemmedo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
