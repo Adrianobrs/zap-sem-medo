@@ -90,7 +90,7 @@ li{margin-bottom:.4rem}
 footer{border-top:1px solid var(--linha);margin-top:3rem;padding:1.5rem 0 3rem;color:var(--suave);font-size:.88rem}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{.barra,#teste,#opiniao,.indice{display:none}}
+@media print{.barra,#teste,#feedback,#opiniao,.indice{display:none}}
 </style>
 </head>
 <body>
@@ -132,6 +132,7 @@ footer{border-top:1px solid var(--linha);margin-top:3rem;padding:1.5rem 0 3rem;c
   <li><a href="#muse">Muse: o que é verdade e o que é boato</a></li>
   <li><a href="#tirar">Dá para tirar o bonequinho do Muse da tela?</a></li>
   <li><a href="#teste">Teste: golpe ou não?</a></li>
+  <li><a href="#feedback">Dê sua opinião em um toque</a></li>
 </ul>
 
 <h2>Veja um golpe por dentro</h2>
@@ -278,6 +279,17 @@ footer{border-top:1px solid var(--linha);margin-top:3rem;padding:1.5rem 0 3rem;c
 </div>
 </section>
 
+<section id="feedback">
+<h2>Esta cartilha ajudou você?</h2>
+<p>Toque em uma resposta. O WhatsApp abre com a mensagem pronta: escolha o grupo onde você recebeu a cartilha e envie.</p>
+<div class="opcoes">
+  <a class="botao" data-op="Ajudou muito" href="#" target="_blank" rel="noopener">👍 Ajudou muito</a>
+  <a class="botao" data-op="Ajudou um pouco" href="#" target="_blank" rel="noopener">🙂 Ajudou um pouco</a>
+  <a class="botao" data-op="Não entendi bem" href="#" target="_blank" rel="noopener">🤔 Não entendi bem</a>
+</div>
+<p class="fontes">Sua opinião será usada em um trabalho da faculdade. Se não quiser que seu nome apareça, avise na mensagem.</p>
+</section>
+
 <section id="opiniao">
 <h2>Ajude outra pessoa</h2>
 <p>Mande esta cartilha para alguém que você quer proteger.</p>
@@ -329,6 +341,11 @@ $("contraste").onclick = function () {
 
 // Botão de compartilhar
 $("enviar").href = "https://wa.me/?text=" + encodeURIComponent("Cartilha gratuita contra golpes no WhatsApp: " + location.href.split("#")[0]);
+
+// Opinião em um toque
+document.querySelectorAll("[data-op]").forEach(function (a) {
+  a.href = "https://wa.me/?text=" + encodeURIComponent("Minha opinião sobre a cartilha Zap Sem Medo: " + a.getAttribute("data-op") + ".\nO mais útil para mim foi: ");
+});
 
 // Teste: g = 1 quando é golpe
 var perguntas = [
