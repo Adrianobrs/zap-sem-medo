@@ -18,6 +18,7 @@
 <meta property="og:description" content="Cartilha gratuita: veja como reconhecer golpes, o que fazer se cair e a verdade sobre o Muse.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Cartilha gratuita: como reconhecer golpes no WhatsApp, o que fazer se você caiu e o que a IA Muse realmente faz.">
+<script>document.documentElement.classList.add("js")</script>
 <style>
 :root{--fundo:#fbfaf6;--papel:#fff;--tinta:#1c2438;--suave:#4d566c;--linha:#d8d6cc;--azul:#1f3f8f;--azul-claro:#e6ebf8;--amarelo:#ffd24a;--vermelho:#a92318;--vermelho-claro:#fbe6e2;--verde:#17633b;--verde-claro:#e0f1e6;--ambar:#7a4b00;--ambar-claro:#fdf0cf}
 *{box-sizing:border-box}
@@ -42,9 +43,19 @@ h1{font-size:2rem;line-height:1.2;margin:2rem 0 .8rem;text-wrap:balance}
 h2{font-size:1.5rem;line-height:1.25;margin:3rem 0 .7rem;text-wrap:balance}
 h3{font-size:1.1rem;margin:0 0 .4rem}
 p{margin:.5rem 0 1rem}
-.indice{padding:0;margin:1.5rem 0;list-style:none;display:grid;gap:.5rem}
-.indice a{display:block;padding:.8rem 1rem;background:var(--azul-claro);border-radius:.5rem;font-weight:700}
-body.contraste .indice a{border:2px solid}
+.js .tela{display:none}
+.js .tela.ativa{display:block}
+.tela h2:first-of-type{margin-top:1rem}
+.escolha{margin:1.6rem 0 .6rem}
+.menu{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:minmax(0,1fr);gap:.7rem}
+.menu span{min-width:0}
+.menu li{margin:0}
+.menu a{display:flex;gap:1rem;align-items:center;padding:.8rem 1rem;min-height:5rem;background:var(--papel);border:2px solid var(--azul);border-radius:.7rem;text-decoration:none;color:var(--tinta)}
+.menu a::after{content:"\203A";margin-left:auto;font-size:2rem;line-height:1;color:var(--azul)}
+.menu b{display:block;font-size:1.1rem;line-height:1.3}
+.menu small{display:block;font-size:.9rem;color:var(--suave)}
+.voltar{margin-top:1rem}
+.js h2[tabindex]:focus{outline:none;box-shadow:none}
 .regra{background:var(--amarelo);color:#1c2438;padding:1.1rem 1.2rem;border-radius:.6rem;font-size:1.1rem}
 .regra p{margin:0}
 .cel{max-width:23rem;margin:1.4rem auto;border:.6rem solid #1c2438;border-radius:1.8rem;overflow:hidden;background:var(--azul-claro)}
@@ -91,7 +102,7 @@ li{margin-bottom:.4rem}
 footer{border-top:1px solid var(--linha);margin-top:3rem;padding:1.5rem 0 3rem;color:var(--suave);font-size:.88rem}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{.barra,#teste,#feedback,#opiniao,.indice{display:none}}
+@media print{.barra,#teste,#feedback,#opiniao,.menu,.escolha,.voltar{display:none}.js .tela{display:block!important}}
 </style>
 </head>
 <body>
@@ -103,8 +114,8 @@ footer{border-top:1px solid var(--linha);margin-top:3rem;padding:1.5rem 0 3rem;c
 </div></div>
 
 <main class="larg" id="inicio">
-<h1>Golpe no WhatsApp: aprenda a reconhecer antes de cair</h1>
-<p>Uma cartilha gratuita, em linguagem simples, para você e sua família. Também explicamos o Muse, a inteligência artificial que apareceu no WhatsApp e deixou muita gente com medo.</p>
+<div class="tela" data-tela="casa">
+<h1>Golpe no WhatsApp? Aprenda a se proteger</h1>
 
 <svg class="fig" viewBox="0 0 640 300" role="img" aria-label="Desenho de uma senhora de óculos, desconfiada, olhando um pedido urgente de Pix no celular. Ao lado, um escudo de proteção." fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
 <path d="M0 300V262Q320 232 640 262V300Z" fill="#c9d4f0" stroke="none"/>
@@ -124,29 +135,27 @@ footer{border-top:1px solid var(--linha);margin-top:3rem;padding:1.5rem 0 3rem;c
 <text x="496" y="118" text-anchor="middle" font-family="Verdana,sans-serif" font-size="25" font-weight="700" fill="#a92318" stroke="none">urgente?</text>
 <path d="M500 176L548 192V226Q546 260 500 280Q454 260 452 226V192Z" fill="#ffd24a"/><path d="M478 228L494 245L524 210" stroke-width="8"/>
 </svg>
-<div class="regra"><p><strong>A regra que mais protege:</strong> pediu dinheiro ou código? Pare e ligue para a pessoa, no número que você já tinha.</p></div>
+<div class="regra"><p><strong>Regra de ouro contra golpes:</strong> pediram dinheiro ou código de verificação? Pare, não responda e confirme por chamada no número antigo.</p></div>
 
-<ul class="indice">
-  <li><a href="#cai">Caí em um golpe, e agora?</a></li>
-  <li><a href="#golpes">Os golpes mais comuns</a></li>
-  <li><a href="#proteger">Proteja sua conta</a></li>
-  <li><a href="#muse">Muse: o que é verdade e o que é boato</a></li>
-  <li><a href="#tirar">Dá para tirar o bonequinho do Muse da tela?</a></li>
-  <li><a href="#teste">Teste: golpe ou não?</a></li>
-  <li><a href="#feedback">Dê sua opinião em um toque</a></li>
+<h2 class="escolha">O que você precisa?</h2>
+<ul class="menu">
+  <li><a href="#golpes"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 10H56V44H28L16 56V44H8Z" fill="#fff"/><path d="M32 18V29M32 36V36.5" stroke="#a92318" stroke-width="5"/></svg><span><b>Recebi uma mensagem estranha</b><small>Veja se é golpe</small></span></a></li>
+  <li><a href="#cai"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M32 6L60 56H4Z" fill="#ffd24a"/><path d="M32 24V38M32 47V47.5" stroke="#a92318" stroke-width="5"/></svg><span><b>Caí em um golpe</b><small>O que fazer agora</small></span></a></li>
+  <li><a href="#proteger"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 28V20Q20 8 32 8Q44 8 44 20V28"/><rect x="12" y="28" width="40" height="28" rx="5" fill="#ffd24a"/><path d="M32 38V46"/></svg><span><b>Quero proteger meu WhatsApp</b><small>Três passos simples</small></span></a></li>
+  <li><a href="#muse"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 24Q22 12 32 12Q42 12 42 22Q42 30 32 33V40" stroke-width="6"/><path d="M32 51V51.5" stroke-width="7"/></svg><span><b>O que é esse bonequinho?</b><small>Entenda o Muse, a IA do WhatsApp</small></span></a></li>
+  <li><a href="#teste"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="25" fill="#fff"/><path d="M20 33L29 42L45 23" stroke="#17633b" stroke-width="6"/></svg><span><b>Quero treinar</b><small>Seis situações: golpe ou não?</small></span></a></li>
 </ul>
+</div>
 
-<h2>Veja um golpe por dentro</h2>
-<p>Esta conversa é inventada, mas é assim que acontece. Repare nos sinais em vermelho.</p>
-<div class="cel" role="group" aria-label="Conversa inventada com Filho"><div class="topo"><span class="av" style="background:#1f3f8f" aria-hidden="true">F</span><span><b>Filho</b><small>número novo, não está nos contatos</small></span></div><div class="conv"><div class="msg ele"><span class="so">Golpista: </span>Oi mãe, troquei de número. Salva esse aqui<small>14:02</small></div><p class="nota">Sinal 1: número novo, do nada</p><div class="msg eu"><span class="so">Você: </span>Oi filho! O que houve com o outro?<small>14:03</small></div><div class="msg ele"><span class="so">Golpista: </span>Caiu na água. Mãe, preciso pagar uma conta hoje e meu banco travou. Faz um Pix de R$ 850 pra mim?<small>14:04</small></div><p class="nota">Sinal 2: pede dinheiro com pressa</p><div class="msg eu"><span class="so">Você: </span>Vou te ligar<small>14:05</small></div><div class="msg ele"><span class="so">Golpista: </span>Não consigo atender, tô em reunião. Faz logo, por favor<small>14:05</small></div><p class="nota">Sinal 3: foge da ligação</p><div class="msg eu"><span class="so">Você: </span>Já liguei no seu número antigo e você atendeu. Isso é golpe!<small>14:09</small></div></div></div>
-
+<div class="tela" data-tela="golpes">
+<p><a class="botao voltar" href="#inicio">← Voltar ao início</a></p>
 <section id="golpes">
-<h2>Os golpes mais comuns</h2>
-<p>Toque em cada um para abrir.</p>
-<details><summary><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="22" r="13" fill="#c98f68"/><path d="M8 60Q10 38 32 38Q54 38 56 60Z" fill="#1f3f8f"/><path d="M17 17H47V25Q40 30 32 24Q24 30 17 25Z" fill="#1c2438"/></svg><span>Falso parente, com "número novo"</span></summary><div>
+<h2>Recebi uma mensagem estranha. É golpe?</h2>
+<p>Aconteceu algo parecido com você? Toque na pergunta para ver a resposta.</p>
+<details><summary><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="22" r="13" fill="#c98f68"/><path d="M8 60Q10 38 32 38Q54 38 56 60Z" fill="#1f3f8f"/><path d="M17 17H47V25Q40 30 32 24Q24 30 17 25Z" fill="#1c2438"/></svg><span>Um parente mandou mensagem de número novo pedindo Pix?</span></summary><div>
   <p>O golpista usa a foto de um filho, neto ou amigo e pede um Pix urgente.</p>
   <p><strong>O que fazer:</strong> ligue para o número antigo da pessoa. Faça uma pergunta que só ela saberia responder.</p></div></details>
-<details><summary><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8L24 6L30 20L23 26Q28 38 39 42L45 34L58 41L56 51Q52 58 44 56Q14 46 9 18Q8 10 14 8Z" fill="#ffd24a"/><path d="M40 6V18M40 26V26.5M52 10V20M52 27V27.5" stroke="#a92318"/></svg><span>"Bom dia" de desconhecido e ameaça de falsa facção</span></summary><div>
+<details><summary><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8L24 6L30 20L23 26Q28 38 39 42L45 34L58 41L56 51Q52 58 44 56Q14 46 9 18Q8 10 14 8Z" fill="#ffd24a"/><path d="M40 6V18M40 26V26.5M52 10V20M52 27V27.5" stroke="#a92318"/></svg><span>Um desconhecido deu "bom dia" e depois ligou com ameaças?</span></summary><div>
   <p>Um número desconhecido manda só um "bom dia". Quando você responde, a pessoa liga, diz que é de uma facção, faz ameaças e exige um Pix.</p>
   <div class="cel" role="group" aria-label="Conversa inventada com número desconhecido"><div class="topo"><span class="av" style="background:#4d566c" aria-hidden="true">?</span><span><b>Número desconhecido</b><small>foto de alguém que você não conhece</small></span></div><div class="conv"><div class="msg ele"><span class="so">Golpista: </span>Oi, bom dia!<small>08:10</small></div><p class="nota">Sinal 1: não diz quem é nem o que quer</p><div class="msg eu"><span class="so">Você: </span>Bom dia! Quem é?<small>08:15</small></div><p class="nota">Sinal 2: sua resposta mostra que o número é usado, e ele liga em seguida</p><p class="aviso">Ligação recebida, 08:16<br>"Sou da facção. Faz um Pix agora ou a gente vai na sua casa."</p><p class="nota">Sinal 3: usa o medo para você pagar sem pensar</p><p class="aviso">Você desligou e bloqueou este número</p></div></div>
   <p><strong>Por que assusta:</strong> eles podem saber seu nome, seu endereço ou o nome de parentes. A polícia explica que esses dados costumam vir de redes sociais e da internet, e que na maioria dos casos a ameaça é falsa.</p>
@@ -160,34 +169,31 @@ footer{border-top:1px solid var(--linha);margin-top:3rem;padding:1.5rem 0 3rem;c
     <li><strong>Alguém apareceu na sua casa, ou você acha que o perigo é real? Ligue 190.</strong></li>
   </ul>
   <p><strong>Para evitar:</strong> não responda a "oi" de número desconhecido. Quem precisa falar com você diz quem é.</p></div></details>
-<details><summary><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="14" width="56" height="36" rx="6" fill="#fff"/><path d="M14 28V36M23 28V36M32 28V36M41 28V36M50 28V36" stroke="#a92318"/></svg><span>Roubo da conta pelo código de 6 números</span></summary><div>
+<details><summary><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="14" width="56" height="36" rx="6" fill="#fff"/><path d="M14 28V36M23 28V36M32 28V36M41 28V36M50 28V36" stroke="#a92318"/></svg><span>Pediram o código de 6 números que chegou por SMS?</span></summary><div>
   <p>Alguém inventa uma história (sorteio, entrega, anúncio) e pede o código que chegou por SMS. Com esse código, a pessoa entra no seu WhatsApp.</p>
   <div class="cel" role="group" aria-label="Conversa inventada com Loja de Prêmios"><div class="topo"><span class="av" style="background:#7a4b00" aria-hidden="true">L</span><span><b>Loja de Prêmios</b><small>conta desconhecida</small></span></div><div class="conv"><div class="msg ele"><span class="so">Golpista: </span>Parabéns! Você ganhou uma cesta de Natal. Chegou um código de 6 números por SMS. Me passa pra liberar?<small>10:12</small></div><div class="msg eu"><span class="so">Você: </span>Não passo código para ninguém.<small>10:14</small></div></div></div>
   <p><strong>O que fazer:</strong> nunca passe o código a ninguém, nem a quem diz ser do WhatsApp.</p></div></details>
-<details><summary><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 38V30Q12 10 32 10Q52 10 52 30V38"/><rect x="6" y="32" width="12" height="18" rx="4" fill="#ffd24a"/><rect x="46" y="32" width="12" height="18" rx="4" fill="#ffd24a"/><path d="M52 50Q50 58 36 58"/></svg><span>Falsa central do banco</span></summary><div>
+<details><summary><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 38V30Q12 10 32 10Q52 10 52 30V38"/><rect x="6" y="32" width="12" height="18" rx="4" fill="#ffd24a"/><rect x="46" y="32" width="12" height="18" rx="4" fill="#ffd24a"/><path d="M52 50Q50 58 36 58"/></svg><span>O "banco" avisou sobre uma compra que você não fez?</span></summary><div>
   <p>A mensagem avisa sobre uma "compra suspeita" e pede senha, transferência ou instalação de um aplicativo.</p>
   <div class="cel" role="group" aria-label="Conversa inventada com Central do Banco"><div class="topo"><span class="av" style="background:#a92318" aria-hidden="true">B</span><span><b>Central do Banco</b><small>conta desconhecida</small></span></div><div class="conv"><div class="msg ele"><span class="so">Golpista: </span>Detectamos uma compra de R$ 2.340 no seu cartão. Para cancelar, instale o aplicativo de segurança deste link.<small>16:20</small></div><div class="msg eu"><span class="so">Você: </span>Vou ligar para o número do meu cartão.<small>16:22</small></div></div></div>
   <p><strong>O que fazer:</strong> encerre a conversa. Ligue para o telefone que está no verso do cartão.</p></div></details>
-<details><summary><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M32 8V56M18 56H46M10 18H54"/><path d="M2 38L10 18L18 38Q10 46 2 38ZM46 38L54 18L62 38Q54 46 46 38Z" fill="#ffd24a"/></svg><span>Falso advogado</span></summary><div>
+<details><summary><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M32 8V56M18 56H46M10 18H54"/><path d="M2 38L10 18L18 38Q10 46 2 38ZM46 38L54 18L62 38Q54 46 46 38Z" fill="#ffd24a"/></svg><span>Um "advogado" pediu uma taxa para liberar seu dinheiro?</span></summary><div>
   <p>O golpista diz que você ganhou um processo e precisa pagar uma taxa para receber.</p>
   <div class="cel" role="group" aria-label="Conversa inventada com Dr. Advogado"><div class="topo"><span class="av" style="background:#17633b" aria-hidden="true">A</span><span><b>Dr. Advogado</b><small>número novo, não está nos contatos</small></span></div><div class="conv"><div class="msg ele"><span class="so">Golpista: </span>Boa notícia! Seu processo foi ganho. Para liberar o valor, pague hoje a taxa de R$ 490 por Pix.<small>09:31</small></div><div class="msg eu"><span class="so">Você: </span>Vou falar com o escritório pelo telefone que eu já tenho.<small>09:35</small></div></div></div>
   <p><strong>O que fazer:</strong> não pague. Fale com seu advogado pelo telefone que você já tinha.</p></div></details>
-<details><summary><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="28" width="48" height="30" rx="3" fill="#ffd24a"/><path d="M4 18H60V29H4Z" fill="#a92318"/><path d="M32 18V58M32 18Q16 14 20 6Q28 2 32 18Q36 2 44 6Q48 14 32 18"/></svg><span>Prêmio, emprego ou dinheiro fácil</span></summary><div>
+<details><summary><svg class="ico" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="28" width="48" height="30" rx="3" fill="#ffd24a"/><path d="M4 18H60V29H4Z" fill="#a92318"/><path d="M32 18V58M32 18Q16 14 20 6Q28 2 32 18Q36 2 44 6Q48 14 32 18"/></svg><span>Ofereceram prêmio, emprego ou dinheiro fácil?</span></summary><div>
   <p>A mensagem promete um ganho e pede que você clique em um link ou pague algo antes.</p>
   <div class="cel" role="group" aria-label="Conversa inventada com Vagas em Casa"><div class="topo"><span class="av" style="background:#1f3f8f" aria-hidden="true">V</span><span><b>Vagas em Casa</b><small>conta desconhecida</small></span></div><div class="conv"><div class="msg ele"><span class="so">Golpista: </span>Ganhe R$ 300 por dia curtindo vídeos! Para começar, faça um depósito de R$ 50.<small>11:47</small></div><div class="msg eu"><span class="so">Você: </span>Emprego de verdade não cobra para começar.<small>11:50</small></div></div></div>
   <p><strong>O que fazer:</strong> não clique e não pague. Procure a empresa pelo site ou telefone oficial.</p></div></details>
-</section>
+<h2>Veja um golpe por dentro</h2>
+<p>Esta conversa é inventada, mas é assim que acontece. Repare nos sinais em vermelho.</p>
+<div class="cel" role="group" aria-label="Conversa inventada com Filho"><div class="topo"><span class="av" style="background:#1f3f8f" aria-hidden="true">F</span><span><b>Filho</b><small>número novo, não está nos contatos</small></span></div><div class="conv"><div class="msg ele"><span class="so">Golpista: </span>Oi mãe, troquei de número. Salva esse aqui<small>14:02</small></div><p class="nota">Sinal 1: número novo, do nada</p><div class="msg eu"><span class="so">Você: </span>Oi filho! O que houve com o outro?<small>14:03</small></div><div class="msg ele"><span class="so">Golpista: </span>Caiu na água. Mãe, preciso pagar uma conta hoje e meu banco travou. Faz um Pix de R$ 850 pra mim?<small>14:04</small></div><p class="nota">Sinal 2: pede dinheiro com pressa</p><div class="msg eu"><span class="so">Você: </span>Vou te ligar<small>14:05</small></div><div class="msg ele"><span class="so">Golpista: </span>Não consigo atender, tô em reunião. Faz logo, por favor<small>14:05</small></div><p class="nota">Sinal 3: foge da ligação</p><div class="msg eu"><span class="so">Você: </span>Já liguei no seu número antigo e você atendeu. Isso é golpe!<small>14:09</small></div></div></div>
 
-<section id="proteger">
-<h2>Proteja sua conta</h2>
-<ol class="tirar">
-<li><svg class="pf" viewBox="0 0 240 240" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="30" y="8" width="180" height="250" rx="18" fill="#1c2438"/><rect x="39" y="22" width="162" height="230" rx="5" fill="#fff" stroke="none"/><text x="120" y="50" font-size="12" fill="#1c2438" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Confirmação em</text><text x="120" y="66" font-size="12" fill="#1c2438" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">duas etapas</text><path d="M107 104V95Q107 82 120 82Q133 82 133 95V104" stroke-width="5"/><rect x="100" y="102" width="40" height="30" rx="5" fill="#ffd24a" stroke-width="3"/><rect x="49.0" y="148" width="19" height="25" rx="4" fill="#e6ebf8" stroke="none"/><circle cx="58.5" cy="160.5" r="3.5" fill="#1f3f8f" stroke="none"/><rect x="73.5" y="148" width="19" height="25" rx="4" fill="#e6ebf8" stroke="none"/><circle cx="83.0" cy="160.5" r="3.5" fill="#1f3f8f" stroke="none"/><rect x="98.0" y="148" width="19" height="25" rx="4" fill="#e6ebf8" stroke="none"/><circle cx="107.5" cy="160.5" r="3.5" fill="#1f3f8f" stroke="none"/><rect x="122.5" y="148" width="19" height="25" rx="4" fill="#e6ebf8" stroke="none"/><circle cx="132.0" cy="160.5" r="3.5" fill="#1f3f8f" stroke="none"/><rect x="147.0" y="148" width="19" height="25" rx="4" fill="#e6ebf8" stroke="none"/><circle cx="156.5" cy="160.5" r="3.5" fill="#1f3f8f" stroke="none"/><rect x="171.5" y="148" width="19" height="25" rx="4" fill="#e6ebf8" stroke="none"/><circle cx="181.0" cy="160.5" r="3.5" fill="#1f3f8f" stroke="none"/><rect x="62" y="190" width="116" height="30" rx="15" fill="#1f3f8f" stroke="none"/><text x="120" y="210" font-size="13" fill="#fff" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Ativar</text></svg><div><h3>1. Crie um PIN no WhatsApp</h3><p>Abra Configurações, depois Conta, depois Confirmação em duas etapas, e toque em Ativar. Não conte o PIN a ninguém.</p></div></li>
-<li><svg class="pf" viewBox="0 0 240 240" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="30" y="8" width="180" height="250" rx="18" fill="#1c2438"/><rect x="39" y="22" width="162" height="230" rx="5" fill="#fff" stroke="none"/><text x="120" y="50" font-size="12" fill="#1c2438" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Dispositivos</text><text x="120" y="66" font-size="12" fill="#1c2438" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">conectados</text><path d="M39 80H201" stroke="#d8dcea" stroke-width="2"/><rect x="50" y="95" width="28" height="19" rx="2" stroke-width="3"/><path d="M46 120H82" stroke-width="3"/><text x="92" y="104" font-size="11" fill="#1c2438" text-anchor="start" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Meu notebook</text><text x="92" y="119" font-size="10" fill="#4d566c" text-anchor="start"  font-family="Verdana,sans-serif" stroke="none">ativo agora</text><rect x="44" y="138" width="152" height="46" rx="6" fill="#fbe6e2" stroke="#a92318" stroke-width="3"/><rect x="52" y="150" width="24" height="16" rx="2" stroke="#a92318" stroke-width="3"/><path d="M49 171H79" stroke="#a92318" stroke-width="3"/><text x="90" y="157" font-size="11" fill="#a92318" text-anchor="start" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Desconhecido</text><text x="90" y="173" font-size="10" fill="#a92318" text-anchor="start"  font-family="Verdana,sans-serif" stroke="none">quem é este?</text><rect x="76" y="198" width="88" height="28" rx="14" fill="#a92318" stroke="none"/><text x="120" y="217" font-size="13" fill="#fff" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Sair</text></svg><div><h3>2. Confira os aparelhos ligados à sua conta</h3><p>Em Configurações, abra Dispositivos conectados. Se houver algum que você não conhece, toque nele e escolha Sair.</p></div></li>
-<li><svg class="pf" viewBox="0 0 240 240" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="30" y="8" width="180" height="250" rx="18" fill="#1c2438"/><rect x="39" y="22" width="162" height="230" rx="5" fill="#fff" stroke="none"/><text x="120" y="52" font-size="14" fill="#1c2438" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Filho?</text><path d="M39 66H201" stroke="#d8dcea" stroke-width="2"/><rect x="46" y="80" width="118" height="30" rx="8" fill="#e6ebf8" stroke="none"/><text x="56" y="99" font-size="12" fill="#1c2438" text-anchor="start"  font-family="Verdana,sans-serif" stroke="none">Me faz um Pix?</text><rect x="70" y="122" width="124" height="44" rx="8" fill="#e0f1e6" stroke="none"/><text x="80" y="140" font-size="12" fill="#1c2438" text-anchor="start"  font-family="Verdana,sans-serif" stroke="none">Qual é a nossa</text><text x="80" y="156" font-size="12" fill="#1c2438" text-anchor="start"  font-family="Verdana,sans-serif" stroke="none">palavra secreta?</text><rect x="46" y="178" width="60" height="30" rx="8" fill="#e6ebf8" stroke="none"/><text x="76" y="197" font-size="14" fill="#1c2438" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">...</text></svg><div><h3>3. Combine uma palavra secreta com a família</h3><p>Quem pedir dinheiro precisa dizer a palavra.</p></div></li>
-</ol>
-<p class="fontes">Telas ilustrativas, com nomes inventados. No seu celular elas podem ser um pouco diferentes.</p>
 </section>
-
+<p><a class="botao voltar" href="#inicio">← Voltar ao início</a></p>
+</div>
+<div class="tela" data-tela="cai">
+<p><a class="botao voltar" href="#inicio">← Voltar ao início</a></p>
 <section id="cai">
 <h2>Caí em um golpe, e agora?</h2>
 <svg class="fig" viewBox="0 0 640 230" role="img" aria-label="Desenho de um celular com um Pix enviado e o botão Contestar. Uma seta leva ao banco, com um relógio que lembra que é preciso ter pressa." fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
@@ -208,8 +214,26 @@ footer{border-top:1px solid var(--linha);margin-top:3rem;padding:1.5rem 0 3rem;c
 </ol>
 </section>
 
+<p><a class="botao voltar" href="#inicio">← Voltar ao início</a></p>
+</div>
+<div class="tela" data-tela="proteger">
+<p><a class="botao voltar" href="#inicio">← Voltar ao início</a></p>
+<section id="proteger">
+<h2>Proteja sua conta</h2>
+<ol class="tirar">
+<li><svg class="pf" viewBox="0 0 240 240" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="30" y="8" width="180" height="250" rx="18" fill="#1c2438"/><rect x="39" y="22" width="162" height="230" rx="5" fill="#fff" stroke="none"/><text x="120" y="50" font-size="12" fill="#1c2438" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Confirmação em</text><text x="120" y="66" font-size="12" fill="#1c2438" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">duas etapas</text><path d="M107 104V95Q107 82 120 82Q133 82 133 95V104" stroke-width="5"/><rect x="100" y="102" width="40" height="30" rx="5" fill="#ffd24a" stroke-width="3"/><rect x="49.0" y="148" width="19" height="25" rx="4" fill="#e6ebf8" stroke="none"/><circle cx="58.5" cy="160.5" r="3.5" fill="#1f3f8f" stroke="none"/><rect x="73.5" y="148" width="19" height="25" rx="4" fill="#e6ebf8" stroke="none"/><circle cx="83.0" cy="160.5" r="3.5" fill="#1f3f8f" stroke="none"/><rect x="98.0" y="148" width="19" height="25" rx="4" fill="#e6ebf8" stroke="none"/><circle cx="107.5" cy="160.5" r="3.5" fill="#1f3f8f" stroke="none"/><rect x="122.5" y="148" width="19" height="25" rx="4" fill="#e6ebf8" stroke="none"/><circle cx="132.0" cy="160.5" r="3.5" fill="#1f3f8f" stroke="none"/><rect x="147.0" y="148" width="19" height="25" rx="4" fill="#e6ebf8" stroke="none"/><circle cx="156.5" cy="160.5" r="3.5" fill="#1f3f8f" stroke="none"/><rect x="171.5" y="148" width="19" height="25" rx="4" fill="#e6ebf8" stroke="none"/><circle cx="181.0" cy="160.5" r="3.5" fill="#1f3f8f" stroke="none"/><rect x="62" y="190" width="116" height="30" rx="15" fill="#1f3f8f" stroke="none"/><text x="120" y="210" font-size="13" fill="#fff" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Ativar</text></svg><div><h3>1. Crie um PIN no WhatsApp</h3><p>Abra Configurações, depois Conta, depois Confirmação em duas etapas, e toque em Ativar. Não conte o PIN a ninguém.</p></div></li>
+<li><svg class="pf" viewBox="0 0 240 240" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="30" y="8" width="180" height="250" rx="18" fill="#1c2438"/><rect x="39" y="22" width="162" height="230" rx="5" fill="#fff" stroke="none"/><text x="120" y="50" font-size="12" fill="#1c2438" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Dispositivos</text><text x="120" y="66" font-size="12" fill="#1c2438" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">conectados</text><path d="M39 80H201" stroke="#d8dcea" stroke-width="2"/><rect x="50" y="95" width="28" height="19" rx="2" stroke-width="3"/><path d="M46 120H82" stroke-width="3"/><text x="92" y="104" font-size="11" fill="#1c2438" text-anchor="start" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Meu notebook</text><text x="92" y="119" font-size="10" fill="#4d566c" text-anchor="start"  font-family="Verdana,sans-serif" stroke="none">ativo agora</text><rect x="44" y="138" width="152" height="46" rx="6" fill="#fbe6e2" stroke="#a92318" stroke-width="3"/><rect x="52" y="150" width="24" height="16" rx="2" stroke="#a92318" stroke-width="3"/><path d="M49 171H79" stroke="#a92318" stroke-width="3"/><text x="90" y="157" font-size="11" fill="#a92318" text-anchor="start" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Desconhecido</text><text x="90" y="173" font-size="10" fill="#a92318" text-anchor="start"  font-family="Verdana,sans-serif" stroke="none">quem é este?</text><rect x="76" y="198" width="88" height="28" rx="14" fill="#a92318" stroke="none"/><text x="120" y="217" font-size="13" fill="#fff" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Sair</text></svg><div><h3>2. Confira os aparelhos ligados à sua conta</h3><p>Em Configurações, abra Dispositivos conectados. Se houver algum que você não conhece, toque nele e escolha Sair.</p></div></li>
+<li><svg class="pf" viewBox="0 0 240 240" aria-hidden="true" fill="none" stroke="#1c2438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="30" y="8" width="180" height="250" rx="18" fill="#1c2438"/><rect x="39" y="22" width="162" height="230" rx="5" fill="#fff" stroke="none"/><text x="120" y="52" font-size="14" fill="#1c2438" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">Filho?</text><path d="M39 66H201" stroke="#d8dcea" stroke-width="2"/><rect x="46" y="80" width="118" height="30" rx="8" fill="#e6ebf8" stroke="none"/><text x="56" y="99" font-size="12" fill="#1c2438" text-anchor="start"  font-family="Verdana,sans-serif" stroke="none">Me faz um Pix?</text><rect x="70" y="122" width="124" height="44" rx="8" fill="#e0f1e6" stroke="none"/><text x="80" y="140" font-size="12" fill="#1c2438" text-anchor="start"  font-family="Verdana,sans-serif" stroke="none">Qual é a nossa</text><text x="80" y="156" font-size="12" fill="#1c2438" text-anchor="start"  font-family="Verdana,sans-serif" stroke="none">palavra secreta?</text><rect x="46" y="178" width="60" height="30" rx="8" fill="#e6ebf8" stroke="none"/><text x="76" y="197" font-size="14" fill="#1c2438" text-anchor="middle" font-weight="700" font-family="Verdana,sans-serif" stroke="none">...</text></svg><div><h3>3. Combine uma palavra secreta com a família</h3><p>Quem pedir dinheiro precisa dizer a palavra.</p></div></li>
+</ol>
+<p class="fontes">Telas ilustrativas, com nomes inventados. No seu celular elas podem ser um pouco diferentes.</p>
+</section>
+
+<p><a class="botao voltar" href="#inicio">← Voltar ao início</a></p>
+</div>
+<div class="tela" data-tela="muse">
+<p><a class="botao voltar" href="#inicio">← Voltar ao início</a></p>
 <section id="muse">
-<h2>Muse: o que é verdade e o que é boato</h2>
+<h2>O que é o bonequinho do Muse?</h2>
 <p>O Muse é um assistente de inteligência artificial da Meta, a empresa dona do WhatsApp. Chegou ao Brasil em 3 de dezembro de 2026 e é para maiores de 18 anos. Usar é opcional.</p>
 <h3>O que ele faz</h3>
 <ul>
@@ -219,21 +243,13 @@ footer{border-top:1px solid var(--linha);margin-top:3rem;padding:1.5rem 0 3rem;c
   <li>Ajuda com e-mail e agenda, se você ligar esses serviços a ele.</li>
 </ul>
 
-<div class="caso"><span class="selo mito">Boato</span>
-  <h3>"O Muse lê todas as minhas conversas"</h3>
-  <p>Suas conversas com outras pessoas são protegidas por criptografia: segundo o WhatsApp, nem a empresa consegue ler. O Muse vê o que você manda ou encaminha para ele e o que você autorizar.</p></div>
-<div class="caso"><span class="selo parte">Verdade em parte</span>
-  <h3>"O Muse coleta meus dados"</h3>
-  <p>Ele guarda o que você conta a ele e o que vem dos serviços que você ligar. A Meta pode usar essas interações para treinar a inteligência artificial, e isso já vem ligado. Também pode receber dados de outras pessoas que aparecem no que você envia. Entidades de defesa do consumidor criticaram esses pontos.</p></div>
-<div class="caso"><span class="selo parte">Verdade em parte</span>
-  <h3>"O Muse faz compras no meu celular"</h3>
-  <p>Ele pode fazer compras, mas a Meta afirma que cada uma precisa da sua aprovação e que o Muse não vê suas senhas nem seus dados de pagamento. Por isso, leia tudo antes de aprovar.</p></div>
-<div class="caso"><span class="selo mito">Boato</span>
-  <h3>"Se o bonequinho apareceu, já estou usando"</h3>
-  <p>O botão aparece mesmo para quem não pediu. Ele só começa a funcionar se você fizer o cadastro.</p></div>
-<div class="caso"><span class="selo mito">Boato</span>
-  <h3>"Apaguei a conversa, então ele esqueceu tudo"</h3>
-  <p>Apagar a conversa no WhatsApp não apaga a memória do Muse. Isso é feito nas configurações do próprio Muse.</p></div>
+<h3>Tire suas dúvidas</h3>
+<p>Toque na pergunta para ver a resposta.</p>
+<details class="caso2"><summary><span>O Muse lê todas as minhas conversas?</span></summary><div><p><span class="selo mito">Não</span></p><p>Suas conversas com outras pessoas são protegidas por criptografia: segundo o WhatsApp, nem a empresa consegue ler. O Muse vê o que você manda ou encaminha para ele e o que você autorizar.</p></div></details>
+<details class="caso2"><summary><span>O Muse coleta meus dados?</span></summary><div><p><span class="selo parte">Em parte</span></p><p>Ele guarda o que você conta a ele e o que vem dos serviços que você ligar. A Meta pode usar essas interações para treinar a inteligência artificial, e isso já vem ligado. Também pode receber dados de outras pessoas que aparecem no que você envia. Entidades de defesa do consumidor criticaram esses pontos.</p></div></details>
+<details class="caso2"><summary><span>O Muse faz compras no meu celular?</span></summary><div><p><span class="selo parte">Só com a sua aprovação</span></p><p>Ele pode fazer compras, mas a Meta afirma que cada uma precisa da sua aprovação e que o Muse não vê suas senhas nem seus dados de pagamento. Por isso, leia tudo antes de aprovar.</p></div></details>
+<details class="caso2"><summary><span>Se o bonequinho apareceu, já estou usando?</span></summary><div><p><span class="selo mito">Não</span></p><p>O botão aparece mesmo para quem não pediu. Ele só começa a funcionar se você fizer o cadastro.</p></div></details>
+<details class="caso2"><summary><span>Apaguei a conversa. Ele esqueceu tudo?</span></summary><div><p><span class="selo mito">Não</span></p><p>Apagar a conversa no WhatsApp não apaga a memória do Muse. Isso é feito nas configurações do próprio Muse.</p></div></details>
 
 <h3>Se você quer usar com mais privacidade</h3>
 <ul>
@@ -269,6 +285,10 @@ footer{border-top:1px solid var(--linha);margin-top:3rem;padding:1.5rem 0 3rem;c
 <p class="fontes">As telas são desenhos simplificados. Informações conferidas em 27/12/2026. Os menus podem mudar com as atualizações.</p>
 </section>
 
+<p><a class="botao voltar" href="#inicio">← Voltar ao início</a></p>
+</div>
+<div class="tela" data-tela="teste">
+<p><a class="botao voltar" href="#inicio">← Voltar ao início</a></p>
 <section id="teste">
 <h2>Teste: golpe ou não?</h2>
 <div class="caso">
@@ -280,6 +300,8 @@ footer{border-top:1px solid var(--linha);margin-top:3rem;padding:1.5rem 0 3rem;c
 </div>
 </section>
 
+<p><a class="botao voltar" href="#inicio">← Voltar ao início</a></p>
+</div>
 <section id="feedback">
 <h2>Esta cartilha ajudou você?</h2>
 <p>Toque em uma resposta. O WhatsApp abre com a mensagem pronta: escolha o grupo onde você recebeu a cartilha e envie.</p>
@@ -299,9 +321,7 @@ footer{border-top:1px solid var(--linha);margin-top:3rem;padding:1.5rem 0 3rem;c
 </div>
 </section>
 
-<section>
-<h2>Fontes</h2>
-<ul class="fontes">
+<details><summary><span>De onde vieram estas informações?</span></summary><div><ul class="fontes">
   <li><a href="https://www.whatsapp.com/privacyquestions?lang=pt">WhatsApp: perguntas sobre privacidade</a></li>
   <li><a href="https://faq.whatsapp.com/479314433984258/?locale=pt_BR">WhatsApp: código de verificação sem solicitação</a></li>
   <li><a href="https://faq.whatsapp.com/1516007700293140/?cms_platform=android&amp;locale=pt_BR">WhatsApp: como desconectar sua conta do Muse</a></li>
@@ -321,7 +341,7 @@ footer{border-top:1px solid var(--linha);margin-top:3rem;padding:1.5rem 0 3rem;c
   <li><a href="https://www.cut.org.br/noticias/golpes-no-whatsapp-veja-como-se-proteger-e-o-que-fazer-se-sua-conta-for-invadida-c45c">CUT: golpes no WhatsApp</a></li>
   <li><a href="https://cresol.com.br/wp-content/uploads/2026/07/Guia-de-prevencao-e-tratamento-de-golpes-no-whatsapp.pdf">Cresol: guia de prevenção a golpes (PDF)</a></li>
 </ul>
-</section>
+</div></details>
 </main>
 
 <footer><div class="larg">Projeto de extensão do curso de Análise e Desenvolvimento de Sistemas da UNINTER, 2026. Material educativo e gratuito, sem vínculo com o WhatsApp ou a Meta. Esta página não pede senhas nem dados bancários. Contamos as visitas sem cookies e sem saber quem você é.</div></footer>
@@ -329,11 +349,25 @@ footer{border-top:1px solid var(--linha);margin-top:3rem;padding:1.5rem 0 3rem;c
 <script>
 var $ = function (id) { return document.getElementById(id); };
 
+// Telas: mostra só a parte que a pessoa escolheu. O botão Voltar do celular também funciona.
+function abrirTela() {
+  var alvo = location.hash.slice(1), el = alvo && $(alvo), tela = el && el.closest(".tela");
+  if (alvo === "feedback" || alvo === "opiniao") return;
+  if (!tela) tela = document.querySelector('[data-tela="casa"]');
+  document.querySelectorAll(".tela").forEach(function (t) { t.classList.toggle("ativa", t === tela); });
+  if (alvo === "tirar") el.scrollIntoView(); else window.scrollTo(0, 0);
+  if (tela.dataset.tela !== "casa") {
+    contar("tela: " + tela.dataset.tela);
+    var t = tela.querySelector("h2"); t.tabIndex = -1; t.focus({ preventScroll: true });
+  }
+}
+window.addEventListener("hashchange", abrirTela);
+
 // Tamanho da letra (3 níveis) e alto contraste
 var niveis = ["", "g", "gg"], nivel = 0;
 $("letra").onclick = function () {
   nivel = (nivel + 1) % 3;
-  document.documentElement.className = niveis[nivel];
+  document.documentElement.className = "js " + niveis[nivel];
   this.textContent = nivel === 2 ? "Letra normal" : "Aumentar letra";
 };
 $("contraste").onclick = function () {
@@ -400,6 +434,7 @@ $("prox").onclick = function () {
   i = 0; pontos = 0; mostrar(); $("perg").focus();
 };
 mostrar();
+abrirTela();
 </script>
 <!-- Contador de visitas. O código da conta é "zapsemmedo" -->
 <script data-goatcounter="https://zapsemmedo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
